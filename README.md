@@ -22,6 +22,7 @@ python -m pip install -r requirements.txt
 
 ```console
 python main.py 25 USD EUR
+python main.py 25 USD EUR --cache ./rates.json
 ```
 
 The first request fetches current rates; a successful response is cached in the user's home directory.
@@ -33,8 +34,10 @@ The converter requests a base-currency rate table from open.er-api.com. If the r
 ## Project structure
 
 ```text
-main.py
-tests/
+05-currency-converter/
+├── main.py
+└── tests/
+    └── test_converter.py
 ```
 
 ## Running the tests
